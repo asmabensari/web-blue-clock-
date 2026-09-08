@@ -1,0 +1,113 @@
+body {
+  background-color: #20316E;
+  margin: 0;
+}
+
+.clock {
+  width: 445px;
+  height: 445px;
+  margin: 80px auto;
+}
+
+.clock-face {
+  width: 392px;
+  height: 392px;
+  border-radius: 50%;
+  background-color: #7C9ED9;
+  border: 26px solid #2B4593;
+  position: relative;
+}
+
+.tick {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  width: 5px;
+  height: 196px; /* reaches from center to rim */
+  transform-origin: bottom; /* pivot is the face's true center */
+}
+
+.tick::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: #20316E;
+  transform: translateX(-50%);
+}
+
+.tick:nth-child(1)  { transform: translateX(-50%) rotate(0deg); }
+.tick:nth-child(2)  { transform: translateX(-50%) rotate(30deg); }
+.tick:nth-child(3)  { transform: translateX(-50%) rotate(60deg); }
+.tick:nth-child(4)  { transform: translateX(-50%) rotate(90deg); }
+.tick:nth-child(5)  { transform: translateX(-50%) rotate(120deg); }
+.tick:nth-child(6)  { transform: translateX(-50%) rotate(150deg); }
+.tick:nth-child(7)  { transform: translateX(-50%) rotate(180deg); }
+.tick:nth-child(8)  { transform: translateX(-50%) rotate(210deg); }
+.tick:nth-child(9)  { transform: translateX(-50%) rotate(240deg); }
+.tick:nth-child(10) { transform: translateX(-50%) rotate(270deg); }
+.tick:nth-child(11) { transform: translateX(-50%) rotate(300deg); }
+.tick:nth-child(12) { transform: translateX(-50%) rotate(330deg); }
+
+.hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom;
+  border-radius: 4px;
+}
+
+.hour-hand {
+  width: 10px;
+  height: 85px;
+  background-color: #2968D6;
+  transform: translateX(-50%) rotate(0deg);
+}
+
+.minute-hand {
+  width: 6px;
+  height: 88px;
+  background-color: #20316E;
+  transform: translateX(-50%) rotate(0deg);
+}
+
+.second-hand {
+  width: 3px;
+  height: 138px;
+  background-color: #2968D6;
+  transform: translateX(-50%) rotate(0deg);
+}
+
+.center-dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background-color: #2968D6;
+  transform: translate(-50%, -50%);
+}
+
+.accent-dot {
+  position: absolute;
+  top: 50%;
+  width: 4.2px;
+  height: 4.2px;
+  border-radius: 50%;
+  background-color: #1E2952;
+  opacity: 0.7;
+}
+
+.accent-dot-left {
+  left: 41.5%;
+  margin-top: 20px;
+}
+
+.accent-dot-right {
+  left: 58.5%;
+  margin-top: 20px;
+}
